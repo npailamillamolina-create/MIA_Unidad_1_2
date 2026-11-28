@@ -17,6 +17,6 @@ Entregar el cuaderno ejecutado y el video MP4 en el Campus Virtual. Para correr 
 Para repetir la demostración del Punto 6 desde la raíz del repositorio, después de ejecutar el cuaderno:
 
 ```bash
-.venv/bin/python predict.py u3_resultados/modelo_u3.json \
-  u3_resultados/data_inference.csv u3_resultados/predictions.csv
+.venv/bin/python unidad_3/predict.py unidad_3/resultados/modelo_u3.json \
+  unidad_3/resultados/data_inference.csv unidad_3/resultados/predictions.csv
 ```

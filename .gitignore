@@ -17,3 +17,6 @@ __pycache__/
 # Archivos temporales del sistema
 .DS_Store
 Thumbs.db
+
+# Copia de predict.py generada por el cuaderno de la Unidad 3
+/unidad_3/resultados/predict.py
